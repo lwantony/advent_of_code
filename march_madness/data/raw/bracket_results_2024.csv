@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2024,1,UConn,connecticut,91,16,Stetson,stetson,52,False
+2024,9,Northwestern,northwestern,77,8,Florida Atlantic,florida-atlantic,65,True
+2024,5,San Diego State,san-diego-state,69,12,UAB,alabama-birmingham,65,False
+2024,13,Yale,yale,78,4,Auburn,auburn,76,True
+2024,11,Duquesne,duquesne,71,6,BYU,brigham-young,67,True
+2024,3,Illinois,illinois,85,14,Morehead State,morehead-state,69,False
+2024,7,Washington State,washington-state,66,10,Drake,drake,61,False
+2024,2,Iowa State,iowa-state,82,15,South Dakota State,south-dakota-state,65,False
+2024,1,UConn,connecticut,75,9,Northwestern,northwestern,58,False
+2024,5,San Diego State,san-diego-state,85,13,Yale,yale,57,False
+2024,3,Illinois,illinois,89,11,Duquesne,duquesne,63,False
+2024,2,Iowa State,iowa-state,67,7,Washington State,washington-state,56,False
+2024,1,UConn,connecticut,82,5,San Diego State,san-diego-state,52,False
+2024,3,Illinois,illinois,72,2,Iowa State,iowa-state,69,True
+2024,1,UConn,connecticut,77,3,Illinois,illinois,52,False
+2024,10,Colorado State,colorado-state,67,10,Colorado State,colorado-state,42,False
+2024,16,Grambling,grambling,88,10,Colorado State,colorado-state,81,True
+2024,1,Purdue,purdue,78,16,Grambling,grambling,50,False
+2024,8,Utah State,utah-state,88,9,TCU,texas-christian,72,False
+2024,5,Gonzaga,gonzaga,86,12,McNeese State,mcneese-state,65,False
+2024,4,Kansas,kansas,93,13,Samford,samford,89,False
+2024,11,Oregon,oregon,87,6,South Carolina,south-carolina,73,True
+2024,3,Creighton,creighton,77,14,Akron,akron,60,False
+2024,7,Texas,texas,56,10,Colorado State,colorado-state,44,False
+2024,2,Tennessee,tennessee,83,15,St. Peter's,saint-peters,49,False
+2024,1,Purdue,purdue,106,8,Utah State,utah-state,67,False
+2024,5,Gonzaga,gonzaga,89,4,Kansas,kansas,68,True
+2024,3,Creighton,creighton,86,11,Oregon,oregon,73,False
+2024,2,Tennessee,tennessee,62,7,Texas,texas,58,False
+2024,1,Purdue,purdue,80,5,Gonzaga,gonzaga,68,False
+2024,2,Tennessee,tennessee,82,3,Creighton,creighton,75,False
+2024,1,Purdue,purdue,72,2,Tennessee,tennessee,66,False
+2024,10,Colorado,colorado,60,10,Colorado,colorado,53,False
+2024,1,Houston,houston,86,16,Longwood,longwood,46,False
+2024,9,Texas A&M,texas-am,98,8,Nebraska,nebraska,83,True
+2024,12,James Madison,james-madison,72,5,Wisconsin,wisconsin,61,True
+2024,4,Duke,duke,64,13,Vermont,vermont,47,False
+2024,11,NC State,north-carolina-state,80,6,Texas Tech,texas-tech,67,True
+2024,14,Oakland,oakland,80,3,Kentucky,kentucky,76,True
+2024,10,Colorado,colorado,102,7,Florida,florida,100,True
+2024,2,Marquette,marquette,87,15,Western Kentucky,western-kentucky,69,False
+2024,1,Houston,houston,100,9,Texas A&M,texas-am,95,False
+2024,4,Duke,duke,93,12,James Madison,james-madison,55,False
+2024,11,NC State,north-carolina-state,79,14,Oakland,oakland,73,False
+2024,2,Marquette,marquette,81,10,Colorado,colorado,77,False
+2024,4,Duke,duke,54,1,Houston,houston,51,True
+2024,11,NC State,north-carolina-state,67,2,Marquette,marquette,58,True
+2024,11,NC State,north-carolina-state,76,4,Duke,duke,64,True
+2024,16,Wagner,wagner,71,16,Wagner,wagner,68,False
+2024,1,UNC,north-carolina,90,16,Wagner,wagner,62,False
+2024,9,Michigan State,michigan-state,69,8,Mississippi State,mississippi-state,51,True
+2024,12,Grand Canyon,grand-canyon,75,5,Saint Mary's,saint-marys-ca,66,True
+2024,4,Alabama,alabama,109,13,College of Charleston,college-of-charleston,96,False
+2024,6,Clemson,clemson,77,11,New Mexico,new-mexico,56,False
+2024,3,Baylor,baylor,92,14,Colgate,colgate,67,False
+2024,7,Dayton,dayton,63,10,Nevada,nevada,60,False
+2024,2,Arizona,arizona,85,15,Long Beach State,long-beach-state,65,False
+2024,1,UNC,north-carolina,85,9,Michigan State,michigan-state,69,False
+2024,4,Alabama,alabama,72,12,Grand Canyon,grand-canyon,61,False
+2024,6,Clemson,clemson,72,3,Baylor,baylor,64,True
+2024,2,Arizona,arizona,78,7,Dayton,dayton,68,False
+2024,4,Alabama,alabama,89,1,UNC,north-carolina,87,True
+2024,6,Clemson,clemson,77,2,Arizona,arizona,72,True
+2024,4,Alabama,alabama,89,6,Clemson,clemson,82,False
+2024,1,UConn,connecticut,86,4,Alabama,alabama,72,False
+2024,1,Purdue,purdue,63,11,NC State,north-carolina-state,50,False
+2024,1,UConn,connecticut,75,1,Purdue,purdue,60,False

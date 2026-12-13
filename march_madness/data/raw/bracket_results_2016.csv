@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2016,16,Florida Gulf Coast,florida-gulf-coast,96,16,FDU,fairleigh-dickinson,65,False
+2016,11,Michigan,michigan,67,16,FDU,fairleigh-dickinson,62,False
+2016,1,UNC,north-carolina,83,16,Florida Gulf Coast,florida-gulf-coast,67,False
+2016,9,Providence,providence,70,8,USC,southern-california,69,True
+2016,5,Indiana,indiana,99,12,Chattanooga,chattanooga,74,False
+2016,4,Kentucky,kentucky,85,13,Stony Brook,stony-brook,57,False
+2016,6,Notre Dame,notre-dame,70,11,Michigan,michigan,63,False
+2016,14,Stephen F. Austin,stephen-f-austin,70,3,West Virginia,west-virginia,56,True
+2016,7,Wisconsin,wisconsin,47,10,Pitt,pittsburgh,43,False
+2016,2,Xavier,xavier,71,15,Weber State,weber-state,53,False
+2016,1,UNC,north-carolina,85,9,Providence,providence,66,False
+2016,5,Indiana,indiana,73,4,Kentucky,kentucky,67,True
+2016,6,Notre Dame,notre-dame,76,14,Stephen F. Austin,stephen-f-austin,75,False
+2016,7,Wisconsin,wisconsin,66,2,Xavier,xavier,63,True
+2016,1,UNC,north-carolina,101,5,Indiana,indiana,86,False
+2016,6,Notre Dame,notre-dame,61,7,Wisconsin,wisconsin,56,False
+2016,1,UNC,north-carolina,88,6,Notre Dame,notre-dame,74,False
+2016,1,Virginia,virginia,81,16,Hampton,hampton,45,False
+2016,9,Butler,butler,71,8,Texas Tech,texas-tech,61,True
+2016,12,Little Rock,arkansas-little-rock,85,5,Purdue,purdue,83,True
+2016,4,Iowa State,iowa-state,94,13,Iona,iona,81,False
+2016,11,Gonzaga,gonzaga,68,6,Seton Hall,seton-hall,52,True
+2016,3,Utah,utah,80,14,Fresno State,fresno-state,69,False
+2016,10,Syracuse,syracuse,70,7,Dayton,dayton,51,True
+2016,15,Middle Tennessee,middle-tennessee,90,2,Michigan State,michigan-state,81,True
+2016,1,Virginia,virginia,77,9,Butler,butler,69,False
+2016,4,Iowa State,iowa-state,78,12,Little Rock,arkansas-little-rock,61,False
+2016,11,Gonzaga,gonzaga,82,3,Utah,utah,59,True
+2016,10,Syracuse,syracuse,75,15,Middle Tennessee,middle-tennessee,50,False
+2016,1,Virginia,virginia,84,4,Iowa State,iowa-state,71,False
+2016,10,Syracuse,syracuse,63,11,Gonzaga,gonzaga,60,False
+2016,10,Syracuse,syracuse,68,1,Virginia,virginia,62,True
+2016,11,Wichita State,wichita-state,70,11,Wichita State,wichita-state,50,False
+2016,1,Kansas,kansas,105,16,Austin Peay,austin-peay,79,False
+2016,9,UConn,connecticut,74,8,Colorado,colorado,67,True
+2016,5,Maryland,maryland,79,12,South Dakota State,south-dakota-state,74,False
+2016,13,Hawaii,hawaii,77,4,California,california,66,True
+2016,11,Wichita State,wichita-state,65,6,Arizona,arizona,55,True
+2016,3,Miami (FL),miami-fl,79,14,Buffalo,buffalo,72,False
+2016,7,Iowa,iowa,72,10,Temple,temple,70,False
+2016,2,Villanova,villanova,86,15,UNC Asheville,north-carolina-asheville,56,False
+2016,1,Kansas,kansas,73,9,UConn,connecticut,61,False
+2016,5,Maryland,maryland,73,13,Hawaii,hawaii,60,False
+2016,3,Miami (FL),miami-fl,65,11,Wichita State,wichita-state,57,False
+2016,2,Villanova,villanova,87,7,Iowa,iowa,68,False
+2016,1,Kansas,kansas,79,5,Maryland,maryland,63,False
+2016,2,Villanova,villanova,92,3,Miami (FL),miami-fl,69,False
+2016,2,Villanova,villanova,64,1,Kansas,kansas,59,True
+2016,16,Holy Cross,holy-cross,59,16,Southern,southern,55,False
+2016,1,Oregon,oregon,91,16,Holy Cross,holy-cross,52,False
+2016,8,St. Joseph's,saint-josephs,78,9,Cincinnati,cincinnati,76,False
+2016,12,Yale,yale,79,5,Baylor,baylor,75,True
+2016,4,Duke,duke,93,13,UNC Wilmington,north-carolina-wilmington,85,False
+2016,11,Northern Iowa,northern-iowa,75,6,Texas,texas,72,True
+2016,3,Texas A&M,texas-am,92,14,Green Bay,green-bay,65,False
+2016,10,VCU,virginia-commonwealth,75,7,Oregon State,oregon-state,67,True
+2016,2,Oklahoma,oklahoma,82,15,Cal State Bakersfield,cal-state-bakersfield,68,False
+2016,1,Oregon,oregon,69,8,St. Joseph's,saint-josephs,64,False
+2016,4,Duke,duke,71,12,Yale,yale,64,False
+2016,3,Texas A&M,texas-am,92,11,Northern Iowa,northern-iowa,88,False
+2016,2,Oklahoma,oklahoma,85,10,VCU,virginia-commonwealth,81,False
+2016,1,Oregon,oregon,82,4,Duke,duke,68,False
+2016,2,Oklahoma,oklahoma,77,3,Texas A&M,texas-am,63,False
+2016,2,Oklahoma,oklahoma,80,1,Oregon,oregon,68,True
+2016,1,UNC,north-carolina,83,10,Syracuse,syracuse,66,False
+2016,2,Villanova,villanova,95,2,Oklahoma,oklahoma,51,False
+2016,2,Villanova,villanova,77,1,UNC,north-carolina,74,True

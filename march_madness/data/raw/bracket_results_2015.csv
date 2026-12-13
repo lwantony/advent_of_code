@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2015,11,Dayton,dayton,56,11,Dayton,dayton,55,False
+2015,1,Villanova,villanova,93,16,Lafayette,lafayette,52,False
+2015,8,NC State,north-carolina-state,66,9,LSU,louisiana-state,65,False
+2015,5,Northern Iowa,northern-iowa,71,12,Wyoming,wyoming,54,False
+2015,4,Louisville,louisville,57,13,UC-Irvine,california-irvine,55,False
+2015,11,Dayton,dayton,66,6,Providence,providence,53,True
+2015,3,Oklahoma,oklahoma,69,14,Albany (NY),albany-ny,60,False
+2015,7,Michigan State,michigan-state,70,10,Georgia,georgia,63,False
+2015,2,Virginia,virginia,79,15,Belmont,belmont,67,False
+2015,8,NC State,north-carolina-state,71,1,Villanova,villanova,68,True
+2015,4,Louisville,louisville,66,5,Northern Iowa,northern-iowa,53,False
+2015,3,Oklahoma,oklahoma,72,11,Dayton,dayton,66,False
+2015,7,Michigan State,michigan-state,60,2,Virginia,virginia,54,True
+2015,4,Louisville,louisville,75,8,NC State,north-carolina-state,65,False
+2015,7,Michigan State,michigan-state,62,3,Oklahoma,oklahoma,58,True
+2015,7,Michigan State,michigan-state,76,4,Louisville,louisville,70,True
+2015,16,Hampton,hampton,74,16,Manhattan,manhattan,64,False
+2015,1,Kentucky,kentucky,79,16,Hampton,hampton,56,False
+2015,8,Cincinnati,cincinnati,66,9,Purdue,purdue,65,False
+2015,5,West Virginia,west-virginia,68,12,Buffalo,buffalo,62,False
+2015,4,Maryland,maryland,65,13,Valparaiso,valparaiso,62,False
+2015,6,Butler,butler,56,11,Texas,texas,48,False
+2015,3,Notre Dame,notre-dame,69,14,Northeastern,northeastern,65,False
+2015,7,Wichita State,wichita-state,81,10,Indiana,indiana,76,False
+2015,2,Kansas,kansas,75,15,New Mexico State,new-mexico-state,56,False
+2015,1,Kentucky,kentucky,64,8,Cincinnati,cincinnati,51,False
+2015,5,West Virginia,west-virginia,69,4,Maryland,maryland,59,True
+2015,3,Notre Dame,notre-dame,67,6,Butler,butler,64,False
+2015,7,Wichita State,wichita-state,78,2,Kansas,kansas,65,True
+2015,1,Kentucky,kentucky,78,5,West Virginia,west-virginia,39,False
+2015,3,Notre Dame,notre-dame,81,7,Wichita State,wichita-state,70,False
+2015,1,Kentucky,kentucky,68,3,Notre Dame,notre-dame,66,False
+2015,16,Robert Morris,robert-morris,81,16,Robert Morris,robert-morris,77,False
+2015,1,Duke,duke,85,16,Robert Morris,robert-morris,56,False
+2015,8,San Diego State,san-diego-state,76,9,St. John's (NY),st-johns-ny,64,False
+2015,5,Utah,utah,57,12,Stephen F. Austin,stephen-f-austin,50,False
+2015,4,Georgetown,georgetown,84,13,Eastern Washington,eastern-washington,74,False
+2015,11,UCLA,ucla,60,6,SMU,southern-methodist,59,True
+2015,14,UAB,alabama-birmingham,60,3,Iowa State,iowa-state,59,True
+2015,7,Iowa,iowa,83,10,Davidson,davidson,52,False
+2015,2,Gonzaga,gonzaga,86,15,North Dakota State,north-dakota-state,76,False
+2015,1,Duke,duke,68,8,San Diego State,san-diego-state,49,False
+2015,5,Utah,utah,75,4,Georgetown,georgetown,64,True
+2015,11,UCLA,ucla,92,14,UAB,alabama-birmingham,75,False
+2015,2,Gonzaga,gonzaga,87,7,Iowa,iowa,68,False
+2015,1,Duke,duke,63,5,Utah,utah,57,False
+2015,2,Gonzaga,gonzaga,74,11,UCLA,ucla,62,False
+2015,1,Duke,duke,66,2,Gonzaga,gonzaga,52,False
+2015,11,Ole Miss,mississippi,94,11,Ole Miss,mississippi,90,False
+2015,1,Wisconsin,wisconsin,86,16,Coastal Carolina,coastal-carolina,72,False
+2015,8,Oregon,oregon,79,9,Oklahoma State,oklahoma-state,73,False
+2015,5,Arkansas,arkansas,56,12,Wofford,wofford,53,False
+2015,4,UNC,north-carolina,67,13,Harvard,harvard,65,False
+2015,6,Xavier,xavier,76,11,Ole Miss,mississippi,57,False
+2015,14,Georgia State,georgia-state,57,3,Baylor,baylor,56,True
+2015,10,Ohio State,ohio-state,75,7,VCU,virginia-commonwealth,72,True
+2015,2,Arizona,arizona,93,15,Texas Southern,texas-southern,72,False
+2015,1,Wisconsin,wisconsin,72,8,Oregon,oregon,65,False
+2015,4,UNC,north-carolina,87,5,Arkansas,arkansas,78,False
+2015,6,Xavier,xavier,75,14,Georgia State,georgia-state,67,False
+2015,2,Arizona,arizona,73,10,Ohio State,ohio-state,58,False
+2015,1,Wisconsin,wisconsin,79,4,UNC,north-carolina,72,False
+2015,2,Arizona,arizona,68,6,Xavier,xavier,60,False
+2015,1,Wisconsin,wisconsin,85,2,Arizona,arizona,78,False
+2015,1,Duke,duke,81,7,Michigan State,michigan-state,61,False
+2015,1,Wisconsin,wisconsin,71,1,Kentucky,kentucky,64,False
+2015,1,Duke,duke,68,1,Wisconsin,wisconsin,63,False

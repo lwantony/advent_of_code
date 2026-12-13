@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2023,16,FDU,fairleigh-dickinson,84,16,FDU,fairleigh-dickinson,61,False
+2023,16,FDU,fairleigh-dickinson,63,1,Purdue,purdue,58,True
+2023,9,Florida Atlantic,florida-atlantic,66,8,Memphis,memphis,65,True
+2023,5,Duke,duke,74,12,Oral Roberts,oral-roberts,51,False
+2023,4,Tennessee,tennessee,58,13,Louisiana,louisiana-lafayette,55,False
+2023,6,Kentucky,kentucky,61,11,Providence,providence,53,False
+2023,3,Kansas State,kansas-state,77,14,Montana State,montana-state,65,False
+2023,7,Michigan State,michigan-state,72,10,USC,southern-california,62,False
+2023,2,Marquette,marquette,78,15,Vermont,vermont,61,False
+2023,9,Florida Atlantic,florida-atlantic,78,16,FDU,fairleigh-dickinson,70,False
+2023,4,Tennessee,tennessee,65,5,Duke,duke,52,False
+2023,3,Kansas State,kansas-state,75,6,Kentucky,kentucky,69,False
+2023,7,Michigan State,michigan-state,69,2,Marquette,marquette,60,True
+2023,9,Florida Atlantic,florida-atlantic,62,4,Tennessee,tennessee,55,True
+2023,3,Kansas State,kansas-state,98,7,Michigan State,michigan-state,93,False
+2023,9,Florida Atlantic,florida-atlantic,79,3,Kansas State,kansas-state,76,True
+2023,11,Pitt,pittsburgh,60,11,Pitt,pittsburgh,59,False
+2023,1,Houston,houston,63,16,Northern Kentucky,northern-kentucky,52,False
+2023,9,Auburn,auburn,83,8,Iowa,iowa,75,True
+2023,5,Miami (FL),miami-fl,63,12,Drake,drake,56,False
+2023,4,Indiana,indiana,71,13,Kent State,kent-state,60,False
+2023,11,Pitt,pittsburgh,59,6,Iowa State,iowa-state,41,True
+2023,3,Xavier,xavier,72,14,Kennesaw State,kennesaw-state,67,False
+2023,10,Penn State,penn-state,76,7,Texas A&M,texas-am,59,True
+2023,2,Texas,texas,81,15,Colgate,colgate,61,False
+2023,1,Houston,houston,81,9,Auburn,auburn,64,False
+2023,5,Miami (FL),miami-fl,85,4,Indiana,indiana,69,True
+2023,3,Xavier,xavier,84,11,Pitt,pittsburgh,73,False
+2023,2,Texas,texas,71,10,Penn State,penn-state,66,False
+2023,5,Miami (FL),miami-fl,89,1,Houston,houston,75,True
+2023,2,Texas,texas,83,3,Xavier,xavier,71,False
+2023,5,Miami (FL),miami-fl,88,2,Texas,texas,81,True
+2023,16,Texas A&M-Corpus Christi,texas-am-corpus-christi,75,16,Southeast Missouri State,southeast-missouri-state,71,False
+2023,1,Alabama,alabama,96,16,Texas A&M-Corpus Christi,texas-am-corpus-christi,75,False
+2023,8,Maryland,maryland,67,9,West Virginia,west-virginia,65,False
+2023,5,San Diego State,san-diego-state,63,12,College of Charleston,college-of-charleston,57,False
+2023,13,Furman,furman,68,4,Virginia,virginia,67,True
+2023,6,Creighton,creighton,72,11,NC State,north-carolina-state,63,False
+2023,3,Baylor,baylor,74,14,UCSB,california-santa-barbara,56,False
+2023,7,Missouri,missouri,76,10,Utah State,utah-state,65,False
+2023,15,Princeton,princeton,59,2,Arizona,arizona,55,True
+2023,1,Alabama,alabama,73,8,Maryland,maryland,51,False
+2023,5,San Diego State,san-diego-state,75,13,Furman,furman,52,False
+2023,6,Creighton,creighton,85,3,Baylor,baylor,76,True
+2023,15,Princeton,princeton,78,7,Missouri,missouri,63,True
+2023,5,San Diego State,san-diego-state,71,1,Alabama,alabama,64,True
+2023,6,Creighton,creighton,86,15,Princeton,princeton,75,False
+2023,5,San Diego State,san-diego-state,57,6,Creighton,creighton,56,False
+2023,11,Arizona State,arizona-state,98,11,Nevada,nevada,73,False
+2023,1,Kansas,kansas,96,16,Howard,howard,68,False
+2023,8,Arkansas,arkansas,73,9,Illinois,illinois,63,False
+2023,5,Saint Mary's,saint-marys-ca,63,12,VCU,virginia-commonwealth,51,False
+2023,4,UConn,connecticut,87,13,Iona,iona,63,False
+2023,6,TCU,texas-christian,72,11,Arizona State,arizona-state,70,False
+2023,3,Gonzaga,gonzaga,82,14,Grand Canyon,grand-canyon,70,False
+2023,7,Northwestern,northwestern,75,10,Boise State,boise-state,67,False
+2023,2,UCLA,ucla,86,15,UNC Asheville,north-carolina-asheville,53,False
+2023,8,Arkansas,arkansas,72,1,Kansas,kansas,71,True
+2023,4,UConn,connecticut,70,5,Saint Mary's,saint-marys-ca,55,False
+2023,3,Gonzaga,gonzaga,84,6,TCU,texas-christian,81,False
+2023,2,UCLA,ucla,68,7,Northwestern,northwestern,63,False
+2023,4,UConn,connecticut,88,8,Arkansas,arkansas,65,False
+2023,3,Gonzaga,gonzaga,79,2,UCLA,ucla,76,True
+2023,4,UConn,connecticut,82,3,Gonzaga,gonzaga,54,True
+2023,5,San Diego State,san-diego-state,72,9,Florida Atlantic,florida-atlantic,71,False
+2023,4,UConn,connecticut,72,5,Miami (FL),miami-fl,59,False
+2023,4,UConn,connecticut,76,5,San Diego State,san-diego-state,59,False

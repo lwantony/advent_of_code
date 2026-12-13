@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2017,16,Mount St. Mary's,mount-st-marys,67,16,New Orleans,new-orleans,66,False
+2017,11,USC,southern-california,75,16,New Orleans,new-orleans,71,False
+2017,1,Villanova,villanova,76,16,Mount St. Mary's,mount-st-marys,56,False
+2017,8,Wisconsin,wisconsin,84,9,Virginia Tech,virginia-tech,74,False
+2017,5,Virginia,virginia,76,12,UNC Wilmington,north-carolina-wilmington,71,False
+2017,4,Florida,florida,80,13,ETSU,east-tennessee-state,65,False
+2017,11,USC,southern-california,66,6,SMU,southern-methodist,65,True
+2017,3,Baylor,baylor,91,14,New Mexico State,new-mexico-state,73,False
+2017,7,South Carolina,south-carolina,93,10,Marquette,marquette,73,False
+2017,2,Duke,duke,87,15,Troy,troy,65,False
+2017,8,Wisconsin,wisconsin,65,1,Villanova,villanova,62,True
+2017,4,Florida,florida,65,5,Virginia,virginia,39,False
+2017,3,Baylor,baylor,82,11,USC,southern-california,78,False
+2017,7,South Carolina,south-carolina,88,2,Duke,duke,81,True
+2017,4,Florida,florida,84,8,Wisconsin,wisconsin,83,False
+2017,7,South Carolina,south-carolina,70,3,Baylor,baylor,50,True
+2017,7,South Carolina,south-carolina,77,4,Florida,florida,70,True
+2017,16,UC-Davis,california-davis,67,16,UC-Davis,california-davis,63,False
+2017,1,Kansas,kansas,100,16,UC-Davis,california-davis,62,False
+2017,9,Michigan State,michigan-state,78,8,Miami (FL),miami-fl,58,True
+2017,5,Iowa State,iowa-state,84,12,Nevada,nevada,73,False
+2017,4,Purdue,purdue,80,13,Vermont,vermont,70,False
+2017,11,Rhode Island,rhode-island,84,6,Creighton,creighton,72,True
+2017,3,Oregon,oregon,93,14,Iona,iona,77,False
+2017,7,Michigan,michigan,92,10,Oklahoma State,oklahoma-state,91,False
+2017,2,Louisville,louisville,78,15,Jacksonville State,jacksonville-state,63,False
+2017,1,Kansas,kansas,90,9,Michigan State,michigan-state,70,False
+2017,4,Purdue,purdue,80,5,Iowa State,iowa-state,76,False
+2017,3,Oregon,oregon,75,11,Rhode Island,rhode-island,72,False
+2017,7,Michigan,michigan,73,2,Louisville,louisville,69,True
+2017,1,Kansas,kansas,98,4,Purdue,purdue,66,False
+2017,3,Oregon,oregon,69,7,Michigan,michigan,68,False
+2017,3,Oregon,oregon,74,1,Kansas,kansas,60,True
+2017,11,Kansas State,kansas-state,95,11,Wake Forest,wake-forest,88,False
+2017,1,UNC,north-carolina,103,16,Texas Southern,texas-southern,64,False
+2017,8,Arkansas,arkansas,77,9,Seton Hall,seton-hall,71,False
+2017,12,Middle Tennessee,middle-tennessee,81,5,Minnesota,minnesota,72,True
+2017,4,Butler,butler,76,13,Winthrop,winthrop,64,False
+2017,6,Cincinnati,cincinnati,75,11,Kansas State,kansas-state,61,False
+2017,3,UCLA,ucla,97,14,Kent State,kent-state,80,False
+2017,10,Wichita State,wichita-state,64,7,Dayton,dayton,58,True
+2017,2,Kentucky,kentucky,79,15,Northern Kentucky,northern-kentucky,70,False
+2017,1,UNC,north-carolina,72,8,Arkansas,arkansas,65,False
+2017,4,Butler,butler,74,12,Middle Tennessee,middle-tennessee,65,False
+2017,3,UCLA,ucla,79,6,Cincinnati,cincinnati,67,False
+2017,2,Kentucky,kentucky,65,10,Wichita State,wichita-state,62,False
+2017,1,UNC,north-carolina,92,4,Butler,butler,80,False
+2017,2,Kentucky,kentucky,86,3,UCLA,ucla,75,False
+2017,1,UNC,north-carolina,75,2,Kentucky,kentucky,73,False
+2017,1,Gonzaga,gonzaga,66,16,South Dakota State,south-dakota-state,46,False
+2017,8,Northwestern,northwestern,68,9,Vanderbilt,vanderbilt,66,False
+2017,5,Notre Dame,notre-dame,60,12,Princeton,princeton,58,False
+2017,4,West Virginia,west-virginia,86,13,Bucknell,bucknell,80,False
+2017,11,Xavier,xavier,76,6,Maryland,maryland,65,True
+2017,3,Florida State,florida-state,86,14,Florida Gulf Coast,florida-gulf-coast,80,False
+2017,7,Saint Mary's,saint-marys-ca,85,10,VCU,virginia-commonwealth,77,False
+2017,2,Arizona,arizona,100,15,North Dakota,north-dakota,82,False
+2017,1,Gonzaga,gonzaga,79,8,Northwestern,northwestern,73,False
+2017,4,West Virginia,west-virginia,83,5,Notre Dame,notre-dame,71,False
+2017,11,Xavier,xavier,91,3,Florida State,florida-state,66,True
+2017,2,Arizona,arizona,69,7,Saint Mary's,saint-marys-ca,60,False
+2017,1,Gonzaga,gonzaga,61,4,West Virginia,west-virginia,58,False
+2017,11,Xavier,xavier,73,2,Arizona,arizona,71,True
+2017,1,Gonzaga,gonzaga,83,11,Xavier,xavier,59,False
+2017,1,Gonzaga,gonzaga,77,7,South Carolina,south-carolina,73,False
+2017,1,UNC,north-carolina,77,3,Oregon,oregon,76,False
+2017,1,UNC,north-carolina,71,1,Gonzaga,gonzaga,65,False

@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2018,16,Radford,radford,71,16,LIU,long-island-university,61,False
+2018,11,St. Bonaventure,st-bonaventure,65,16,LIU,long-island-university,58,False
+2018,1,Villanova,villanova,87,16,Radford,radford,61,False
+2018,9,Alabama,alabama,86,8,Virginia Tech,virginia-tech,83,True
+2018,5,West Virginia,west-virginia,85,12,Murray State,murray-state,68,False
+2018,13,Marshall,marshall,81,4,Wichita State,wichita-state,75,True
+2018,6,Florida,florida,77,11,St. Bonaventure,st-bonaventure,62,False
+2018,3,Texas Tech,texas-tech,70,14,Stephen F. Austin,stephen-f-austin,60,False
+2018,10,Butler,butler,79,7,Arkansas,arkansas,62,True
+2018,2,Purdue,purdue,74,15,Cal State Fullerton,cal-state-fullerton,48,False
+2018,1,Villanova,villanova,81,9,Alabama,alabama,58,False
+2018,5,West Virginia,west-virginia,94,13,Marshall,marshall,71,False
+2018,3,Texas Tech,texas-tech,69,6,Florida,florida,66,False
+2018,2,Purdue,purdue,76,10,Butler,butler,73,False
+2018,1,Villanova,villanova,90,5,West Virginia,west-virginia,78,False
+2018,3,Texas Tech,texas-tech,78,2,Purdue,purdue,65,True
+2018,1,Villanova,villanova,71,3,Texas Tech,texas-tech,59,False
+2018,11,Syracuse,syracuse,60,11,Syracuse,syracuse,56,False
+2018,1,Kansas,kansas,76,16,Penn,pennsylvania,60,False
+2018,8,Seton Hall,seton-hall,94,9,NC State,north-carolina-state,83,False
+2018,5,Clemson,clemson,79,12,New Mexico State,new-mexico-state,68,False
+2018,4,Auburn,auburn,62,13,College of Charleston,college-of-charleston,58,False
+2018,11,Syracuse,syracuse,57,6,TCU,texas-christian,52,True
+2018,3,Michigan State,michigan-state,82,14,Bucknell,bucknell,78,False
+2018,7,Rhode Island,rhode-island,83,10,Oklahoma,oklahoma,78,False
+2018,2,Duke,duke,89,15,Iona,iona,67,False
+2018,1,Kansas,kansas,83,8,Seton Hall,seton-hall,79,False
+2018,5,Clemson,clemson,84,4,Auburn,auburn,53,True
+2018,11,Syracuse,syracuse,55,3,Michigan State,michigan-state,53,True
+2018,2,Duke,duke,87,7,Rhode Island,rhode-island,62,False
+2018,1,Kansas,kansas,80,5,Clemson,clemson,76,False
+2018,2,Duke,duke,69,11,Syracuse,syracuse,65,False
+2018,1,Kansas,kansas,85,2,Duke,duke,81,False
+2018,16,UMBC,maryland-baltimore-county,74,1,Virginia,virginia,54,True
+2018,9,Kansas State,kansas-state,69,8,Creighton,creighton,59,True
+2018,5,Kentucky,kentucky,78,12,Davidson,davidson,73,False
+2018,13,Buffalo,buffalo,89,4,Arizona,arizona,68,True
+2018,11,Loyola (IL),loyola-il,64,6,Miami (FL),miami-fl,62,True
+2018,3,Tennessee,tennessee,73,14,Wright State,wright-state,47,False
+2018,7,Nevada,nevada,87,10,Texas,texas,83,False
+2018,2,Cincinnati,cincinnati,68,15,Georgia State,georgia-state,53,False
+2018,9,Kansas State,kansas-state,50,16,UMBC,maryland-baltimore-county,43,False
+2018,5,Kentucky,kentucky,95,13,Buffalo,buffalo,75,False
+2018,11,Loyola (IL),loyola-il,63,3,Tennessee,tennessee,62,True
+2018,7,Nevada,nevada,75,2,Cincinnati,cincinnati,73,True
+2018,9,Kansas State,kansas-state,61,5,Kentucky,kentucky,58,True
+2018,11,Loyola (IL),loyola-il,69,7,Nevada,nevada,68,True
+2018,11,Loyola (IL),loyola-il,78,9,Kansas State,kansas-state,62,True
+2018,16,Texas Southern,texas-southern,64,16,Texas Southern,texas-southern,46,False
+2018,1,Xavier,xavier,102,16,Texas Southern,texas-southern,83,False
+2018,9,Florida State,florida-state,67,8,Missouri,missouri,54,True
+2018,5,Ohio State,ohio-state,81,12,South Dakota State,south-dakota-state,73,False
+2018,4,Gonzaga,gonzaga,68,13,UNC Greensboro,north-carolina-greensboro,64,False
+2018,6,Houston,houston,67,11,San Diego State,san-diego-state,65,False
+2018,3,Michigan,michigan,61,14,Montana,montana,47,False
+2018,7,Texas A&M,texas-am,73,10,Providence,providence,69,False
+2018,2,UNC,north-carolina,84,15,Lipscomb,lipscomb,66,False
+2018,9,Florida State,florida-state,75,1,Xavier,xavier,70,True
+2018,4,Gonzaga,gonzaga,90,5,Ohio State,ohio-state,84,False
+2018,3,Michigan,michigan,64,6,Houston,houston,63,False
+2018,7,Texas A&M,texas-am,86,2,UNC,north-carolina,65,True
+2018,9,Florida State,florida-state,75,4,Gonzaga,gonzaga,60,True
+2018,3,Michigan,michigan,99,7,Texas A&M,texas-am,72,False
+2018,3,Michigan,michigan,58,9,Florida State,florida-state,54,False
+2018,1,Villanova,villanova,95,1,Kansas,kansas,79,False
+2018,3,Michigan,michigan,69,11,Loyola (IL),loyola-il,57,False
+2018,1,Villanova,villanova,79,3,Michigan,michigan,62,False

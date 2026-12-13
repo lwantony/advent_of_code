@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2019,16,North Dakota State,north-dakota-state,78,16,North Carolina Central,north-carolina-central,74,False
+2019,11,Belmont,belmont,81,16,North Carolina Central,north-carolina-central,70,False
+2019,1,Duke,duke,85,16,North Dakota State,north-dakota-state,62,False
+2019,9,UCF,central-florida,73,8,VCU,virginia-commonwealth,58,True
+2019,12,Liberty,liberty,80,5,Mississippi State,mississippi-state,76,True
+2019,4,Virginia Tech,virginia-tech,66,13,Saint Louis,saint-louis,52,False
+2019,6,Maryland,maryland,79,11,Belmont,belmont,77,False
+2019,3,LSU,louisiana-state,79,14,Yale,yale,74,False
+2019,10,Minnesota,minnesota,86,7,Louisville,louisville,76,True
+2019,2,Michigan State,michigan-state,76,15,Bradley,bradley,65,False
+2019,1,Duke,duke,77,9,UCF,central-florida,76,False
+2019,4,Virginia Tech,virginia-tech,67,12,Liberty,liberty,58,False
+2019,3,LSU,louisiana-state,69,6,Maryland,maryland,67,False
+2019,2,Michigan State,michigan-state,70,10,Minnesota,minnesota,50,False
+2019,1,Duke,duke,75,4,Virginia Tech,virginia-tech,73,False
+2019,2,Michigan State,michigan-state,80,3,LSU,louisiana-state,63,False
+2019,2,Michigan State,michigan-state,68,1,Duke,duke,67,True
+2019,1,UNC,north-carolina,88,16,Iona,iona,73,False
+2019,9,Washington,washington,78,8,Utah State,utah-state,61,True
+2019,5,Auburn,auburn,78,12,New Mexico State,new-mexico-state,77,False
+2019,4,Kansas,kansas,87,13,Northeastern,northeastern,53,False
+2019,11,Ohio State,ohio-state,62,6,Iowa State,iowa-state,59,True
+2019,3,Houston,houston,84,14,Georgia State,georgia-state,55,False
+2019,7,Wofford,wofford,84,10,Seton Hall,seton-hall,68,False
+2019,2,Kentucky,kentucky,79,15,Abilene Christian,abilene-christian,44,False
+2019,1,UNC,north-carolina,81,9,Washington,washington,59,False
+2019,5,Auburn,auburn,89,4,Kansas,kansas,75,True
+2019,3,Houston,houston,74,11,Ohio State,ohio-state,59,False
+2019,2,Kentucky,kentucky,62,7,Wofford,wofford,56,False
+2019,5,Auburn,auburn,97,1,UNC,north-carolina,80,True
+2019,2,Kentucky,kentucky,62,3,Houston,houston,58,False
+2019,5,Auburn,auburn,77,2,Kentucky,kentucky,71,True
+2019,1,Virginia,virginia,71,16,Gardner-Webb,gardner-webb,56,False
+2019,9,Oklahoma,oklahoma,95,8,Ole Miss,mississippi,72,True
+2019,12,Oregon,oregon,72,5,Wisconsin,wisconsin,54,True
+2019,13,UC-Irvine,california-irvine,70,4,Kansas State,kansas-state,64,True
+2019,6,Villanova,villanova,61,11,Saint Mary's,saint-marys-ca,57,False
+2019,3,Purdue,purdue,61,14,Old Dominion,old-dominion,48,False
+2019,10,Iowa,iowa,79,7,Cincinnati,cincinnati,72,True
+2019,2,Tennessee,tennessee,77,15,Colgate,colgate,70,False
+2019,1,Virginia,virginia,63,9,Oklahoma,oklahoma,51,False
+2019,12,Oregon,oregon,73,13,UC-Irvine,california-irvine,54,False
+2019,3,Purdue,purdue,87,6,Villanova,villanova,61,False
+2019,2,Tennessee,tennessee,83,10,Iowa,iowa,77,False
+2019,1,Virginia,virginia,53,12,Oregon,oregon,49,False
+2019,3,Purdue,purdue,99,2,Tennessee,tennessee,94,True
+2019,1,Virginia,virginia,80,3,Purdue,purdue,75,False
+2019,16,FDU,fairleigh-dickinson,82,16,FDU,fairleigh-dickinson,76,False
+2019,11,Arizona State,arizona-state,74,16,FDU,fairleigh-dickinson,65,False
+2019,1,Gonzaga,gonzaga,87,16,FDU,fairleigh-dickinson,49,False
+2019,9,Baylor,baylor,78,8,Syracuse,syracuse,69,True
+2019,12,Murray State,murray-state,83,5,Marquette,marquette,64,True
+2019,4,Florida State,florida-state,76,13,Vermont,vermont,69,False
+2019,6,Buffalo,buffalo,91,11,Arizona State,arizona-state,74,False
+2019,3,Texas Tech,texas-tech,72,14,Northern Kentucky,northern-kentucky,57,False
+2019,10,Florida,florida,70,7,Nevada,nevada,61,True
+2019,2,Michigan,michigan,74,15,Montana,montana,55,False
+2019,1,Gonzaga,gonzaga,83,9,Baylor,baylor,71,False
+2019,4,Florida State,florida-state,90,12,Murray State,murray-state,62,False
+2019,3,Texas Tech,texas-tech,78,6,Buffalo,buffalo,58,False
+2019,2,Michigan,michigan,64,10,Florida,florida,49,False
+2019,1,Gonzaga,gonzaga,72,4,Florida State,florida-state,58,False
+2019,3,Texas Tech,texas-tech,63,2,Michigan,michigan,44,True
+2019,3,Texas Tech,texas-tech,75,1,Gonzaga,gonzaga,69,True
+2019,3,Texas Tech,texas-tech,61,2,Michigan State,michigan-state,51,True
+2019,1,Virginia,virginia,63,5,Auburn,auburn,62,False
+2019,1,Virginia,virginia,85,3,Texas Tech,texas-tech,77,False

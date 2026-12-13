@@ -1,0 +1,68 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2025,16,Mount St. Mary's,mount-st-marys,83,16,Mount St. Mary's,mount-st-marys,72,False
+2025,1,Duke,duke,93,16,Mount St. Mary's,mount-st-marys,49,False
+2025,9,Baylor,baylor,75,8,Mississippi State,mississippi-state,72,True
+2025,5,Oregon,oregon,81,12,Liberty,liberty,52,False
+2025,4,Arizona,arizona,93,13,Akron,akron,65,False
+2025,6,BYU,brigham-young,80,11,VCU,virginia-commonwealth,71,False
+2025,3,Wisconsin,wisconsin,85,14,Montana,montana,66,False
+2025,7,Saint Mary's,saint-marys-ca,59,10,Vanderbilt,vanderbilt,56,False
+2025,2,Alabama,alabama,90,15,Robert Morris,robert-morris,81,False
+2025,1,Duke,duke,89,9,Baylor,baylor,66,False
+2025,4,Arizona,arizona,87,5,Oregon,oregon,83,False
+2025,6,BYU,brigham-young,91,3,Wisconsin,wisconsin,89,True
+2025,2,Alabama,alabama,80,7,Saint Mary's,saint-marys-ca,66,False
+2025,1,Duke,duke,100,4,Arizona,arizona,93,False
+2025,2,Alabama,alabama,113,6,BYU,brigham-young,88,False
+2025,1,Duke,duke,85,2,Alabama,alabama,65,False
+2025,11,Xavier,xavier,86,11,Xavier,xavier,80,False
+2025,1,Houston,houston,78,16,SIU-Edwardsville,southern-illinois-edwardsville,40,False
+2025,8,Gonzaga,gonzaga,89,9,Georgia,georgia,68,False
+2025,12,McNeese State,mcneese-state,69,5,Clemson,clemson,67,True
+2025,4,Purdue,purdue,75,13,High Point,high-point,63,False
+2025,6,Illinois,illinois,86,11,Xavier,xavier,73,False
+2025,3,Kentucky,kentucky,76,14,Troy,troy,57,False
+2025,7,UCLA,ucla,72,10,Utah State,utah-state,47,False
+2025,2,Tennessee,tennessee,77,15,Wofford,wofford,62,False
+2025,1,Houston,houston,81,8,Gonzaga,gonzaga,76,False
+2025,4,Purdue,purdue,76,12,McNeese State,mcneese-state,62,False
+2025,3,Kentucky,kentucky,84,6,Illinois,illinois,75,False
+2025,2,Tennessee,tennessee,67,7,UCLA,ucla,58,False
+2025,1,Houston,houston,62,4,Purdue,purdue,60,False
+2025,2,Tennessee,tennessee,78,3,Kentucky,kentucky,65,False
+2025,1,Houston,houston,69,2,Tennessee,tennessee,50,False
+2025,11,UNC,north-carolina,95,11,UNC,north-carolina,68,False
+2025,16,Alabama State,alabama-state,70,11,UNC,north-carolina,68,True
+2025,1,Auburn,auburn,83,16,Alabama State,alabama-state,63,False
+2025,9,Creighton,creighton,89,8,Louisville,louisville,75,True
+2025,5,Michigan,michigan,68,12,UC-San Diego,california-san-diego,65,False
+2025,4,Texas A&M,texas-am,80,13,Yale,yale,71,False
+2025,6,Ole Miss,mississippi,71,11,UNC,north-carolina,64,False
+2025,3,Iowa State,iowa-state,82,14,Lipscomb,lipscomb,55,False
+2025,10,New Mexico,new-mexico,75,7,Marquette,marquette,66,True
+2025,2,Michigan State,michigan-state,87,15,Bryant,bryant,62,False
+2025,1,Auburn,auburn,82,9,Creighton,creighton,70,False
+2025,5,Michigan,michigan,91,4,Texas A&M,texas-am,79,True
+2025,6,Ole Miss,mississippi,91,3,Iowa State,iowa-state,78,True
+2025,2,Michigan State,michigan-state,71,10,New Mexico,new-mexico,63,False
+2025,1,Auburn,auburn,78,5,Michigan,michigan,65,False
+2025,2,Michigan State,michigan-state,73,6,Ole Miss,mississippi,70,False
+2025,1,Auburn,auburn,70,2,Michigan State,michigan-state,64,False
+2025,1,Florida,florida,95,16,Norfolk State,norfolk-state,69,False
+2025,8,UConn,connecticut,67,9,Oklahoma,oklahoma,59,False
+2025,12,Colorado State,colorado-state,78,5,Memphis,memphis,70,True
+2025,4,Maryland,maryland,81,13,Grand Canyon,grand-canyon,49,False
+2025,11,Drake,drake,67,6,Missouri,missouri,57,True
+2025,3,Texas Tech,texas-tech,82,14,UNC Wilmington,north-carolina-wilmington,72,False
+2025,10,Arkansas,arkansas,79,7,Kansas,kansas,72,True
+2025,2,St. John's (NY),st-johns-ny,83,15,Omaha,nebraska-omaha,53,False
+2025,1,Florida,florida,77,8,UConn,connecticut,75,False
+2025,4,Maryland,maryland,72,12,Colorado State,colorado-state,71,False
+2025,3,Texas Tech,texas-tech,77,11,Drake,drake,64,False
+2025,10,Arkansas,arkansas,75,2,St. John's (NY),st-johns-ny,66,True
+2025,1,Florida,florida,87,4,Maryland,maryland,71,False
+2025,3,Texas Tech,texas-tech,85,10,Arkansas,arkansas,83,False
+2025,1,Florida,florida,84,3,Texas Tech,texas-tech,79,False
+2025,1,Houston,houston,70,1,Duke,duke,67,False
+2025,1,Florida,florida,79,1,Auburn,auburn,73,False
+2025,1,Florida,florida,65,1,Houston,houston,63,False

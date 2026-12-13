@@ -1,0 +1,67 @@
+year,winner_seed,winner_team,winner_key,winner_score,loser_seed,loser_team,loser_key,loser_score,upset
+2021,16,Texas Southern,texas-southern,60,16,Texas Southern,texas-southern,52,False
+2021,11,UCLA,ucla,86,16,Texas Southern,texas-southern,80,False
+2021,1,Michigan,michigan,82,16,Texas Southern,texas-southern,66,False
+2021,8,LSU,louisiana-state,76,9,St. Bonaventure,st-bonaventure,61,False
+2021,5,Colorado,colorado,96,12,Georgetown,georgetown,73,False
+2021,4,Florida State,florida-state,64,13,UNC Greensboro,north-carolina-greensboro,54,False
+2021,11,UCLA,ucla,73,6,BYU,brigham-young,62,True
+2021,14,Abilene Christian,abilene-christian,53,3,Texas,texas,52,True
+2021,10,Maryland,maryland,63,7,UConn,connecticut,54,True
+2021,2,Alabama,alabama,68,15,Iona,iona,55,False
+2021,1,Michigan,michigan,86,8,LSU,louisiana-state,78,False
+2021,4,Florida State,florida-state,71,5,Colorado,colorado,53,False
+2021,11,UCLA,ucla,67,14,Abilene Christian,abilene-christian,47,False
+2021,2,Alabama,alabama,96,10,Maryland,maryland,77,False
+2021,1,Michigan,michigan,76,4,Florida State,florida-state,58,False
+2021,11,UCLA,ucla,88,2,Alabama,alabama,78,True
+2021,11,UCLA,ucla,51,1,Michigan,michigan,49,True
+2021,1,Illinois,illinois,78,16,Drexel,drexel,49,False
+2021,8,Loyola (IL),loyola-il,71,9,Georgia Tech,georgia-tech,60,False
+2021,12,Oregon State,oregon-state,70,5,Tennessee,tennessee,56,True
+2021,4,Oklahoma State,oklahoma-state,69,13,Liberty,liberty,60,False
+2021,11,Syracuse,syracuse,78,6,San Diego State,san-diego-state,62,True
+2021,3,West Virginia,west-virginia,84,14,Morehead State,morehead-state,67,False
+2021,10,Rutgers,rutgers,60,7,Clemson,clemson,56,True
+2021,2,Houston,houston,87,15,Cleveland State,cleveland-state,56,False
+2021,8,Loyola (IL),loyola-il,71,1,Illinois,illinois,58,True
+2021,12,Oregon State,oregon-state,80,4,Oklahoma State,oklahoma-state,70,True
+2021,11,Syracuse,syracuse,75,3,West Virginia,west-virginia,72,True
+2021,2,Houston,houston,63,10,Rutgers,rutgers,60,False
+2021,12,Oregon State,oregon-state,65,8,Loyola (IL),loyola-il,58,True
+2021,2,Houston,houston,62,11,Syracuse,syracuse,46,False
+2021,2,Houston,houston,67,12,Oregon State,oregon-state,61,False
+2021,1,Baylor,baylor,79,16,Hartford,hartford,55,False
+2021,9,Wisconsin,wisconsin,85,8,UNC,north-carolina,62,True
+2021,5,Villanova,villanova,73,12,Winthrop,winthrop,63,False
+2021,13,North Texas,north-texas,78,4,Purdue,purdue,69,True
+2021,6,Texas Tech,texas-tech,65,11,Utah State,utah-state,53,False
+2021,3,Arkansas,arkansas,85,14,Colgate,colgate,68,False
+2021,7,Florida,florida,75,10,Virginia Tech,virginia-tech,70,False
+2021,15,Oral Roberts,oral-roberts,75,2,Ohio State,ohio-state,72,True
+2021,1,Baylor,baylor,76,9,Wisconsin,wisconsin,63,False
+2021,5,Villanova,villanova,84,13,North Texas,north-texas,61,False
+2021,3,Arkansas,arkansas,68,6,Texas Tech,texas-tech,66,False
+2021,15,Oral Roberts,oral-roberts,81,7,Florida,florida,78,True
+2021,1,Baylor,baylor,62,5,Villanova,villanova,51,False
+2021,3,Arkansas,arkansas,72,15,Oral Roberts,oral-roberts,70,False
+2021,1,Baylor,baylor,81,3,Arkansas,arkansas,72,False
+2021,16,Norfolk State,norfolk-state,54,16,Appalachian State,appalachian-state,53,False
+2021,11,Drake,drake,53,16,Appalachian State,appalachian-state,52,False
+2021,1,Gonzaga,gonzaga,98,16,Norfolk State,norfolk-state,55,False
+2021,8,Oklahoma,oklahoma,72,9,Missouri,missouri,68,False
+2021,5,Creighton,creighton,63,12,UCSB,california-santa-barbara,62,False
+2021,13,Ohio,ohio,62,4,Virginia,virginia,58,True
+2021,6,USC,southern-california,72,11,Drake,drake,56,False
+2021,3,Kansas,kansas,93,14,Eastern Washington,eastern-washington,84,False
+2021,2,Iowa,iowa,86,15,Grand Canyon,grand-canyon,74,False
+2021,1,Gonzaga,gonzaga,87,8,Oklahoma,oklahoma,71,False
+2021,5,Creighton,creighton,72,13,Ohio,ohio,58,False
+2021,6,USC,southern-california,85,3,Kansas,kansas,51,True
+2021,7,Oregon,oregon,95,2,Iowa,iowa,80,True
+2021,1,Gonzaga,gonzaga,83,5,Creighton,creighton,65,False
+2021,6,USC,southern-california,82,7,Oregon,oregon,68,False
+2021,1,Gonzaga,gonzaga,85,6,USC,southern-california,66,False
+2021,1,Gonzaga,gonzaga,93,11,UCLA,ucla,90,False
+2021,1,Baylor,baylor,78,2,Houston,houston,59,False
+2021,1,Baylor,baylor,86,1,Gonzaga,gonzaga,70,False
